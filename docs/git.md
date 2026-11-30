@@ -57,3 +57,6 @@ git submodule status # Show submodules commits tracked by the parent repository
 git worktree add ../<folder> -b <branch> # Create new branch as worktree
 git worktree add ../<folder> <branch> # Add worktree for an existing branch
 
+# bundle
+git bundle create <name>.bundle --all # Bundle repository into a single file
+git pull <name>.bundle <branch> # Fetch and merge branch from bundle 
